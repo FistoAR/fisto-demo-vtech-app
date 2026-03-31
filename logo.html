@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V Tech Web Application</title>
+
+    <!-- ******************************* CSS  *********************************** -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/logo.css">
+
+    <!-- ******************************* Font Links  ***************************** -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/@google/model-viewer@latest/dist/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="icon" href="./assets/images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+
+
+    <div class="main">
+
+        <!-- ************************* Navigation Bar ************************* -->
+
+        <nav class="navbar">
+            <div class="logo">
+                <!-- <img src="./assets/images/popular_logo.webp" alt="popularlogo" title="popularlogo"
+                    loading="eager" width="20%" height="auto"> -->
+                    <img src="./assets/images/rongoli.gif" alt="gif file">
+                    <img src="./assets/images/popularcompanylogo.png" alt="logo text">
+                </div>
+            <ul class="nav-links">
+                <!-- <li><a href="https://www.popularwater.in/">Home</a></li> -->
+                <!-- <li><button id="exportSVG">Export SVG</button></li> -->
+                <li><button id="exportPDF" style="display: none;">Export PDF</button></li>
+                <li><button id="exportPNG" style="display: none;">Export PNG</button></li>
+                <li><button id="templateDesignButton">Template Design</button>
+                </li>
+                <li><button id="export3dModel" style="display: none;">Export 3D Model</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                &#9776;
+            </div>
+        </nav>
+
+        <!-- ************************* Main Section ************************* -->
+        <div class="logoSection">
+
+            <div class="left-side-section">
+
+                <div class="upload2" id="upload2" role="region" aria-labelledby="uploadHeader2">
+                    <div class="upload-header2" id="uploadHeader2" tabindex="0" role="button" aria-expanded="false"
+                        aria-controls="uploadsec2" aria-label="Upload your logo section">
+                        <h2>Upload Your Image</h2>
+                        <img src="./assets/images/uparrow.png" alt="Toggle dropdown" title="Toggle dropdown"
+                            loading="eager" width="5%" height="auto" class="uparrow2" />
+                    </div>
+                    <div class="uploadsec2" id="uploadsec2" style="display: none;" role="region" aria-live="polite"
+                        aria-hidden="true">
+                        <input type="file" id="fileInput2" style="display: none" aria-label="Select file to upload">
+                        <img src="./assets/images/uploadarrow.png" alt="Open file manager" title="Open file manager"
+                            loading="eager" width="5%" height="auto" id="uploadArrow2" role="button"
+                            aria-label="Click or press Enter/Space to open file manager" />
+                        <h3 id="uploadText2">Choose a file or drag & drop it here</h3>
+                        <h4>JPEG, PNG, PDF formats, up to 10MB</h4>
+                        <h4>Height: 1775px, Width: 710px</h4>
+                    </div>
+                </div>
+
+                <p class="bottle-model-header">Bottle</p>
+                <div class="model-buttons-container">
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel3.gltf"><img
+                            src="./assets/images/modelImages/3d_button_1.webp" alt="bottle image" id="bottle1" class="active"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel2.gltf"><img
+                            src="./assets/images/modelImages/3d_button_2.webp" alt="bottle image" id="bottle2"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel4.gltf"><img
+                            src="./assets/images/modelImages/3d_button_3.webp" alt="bottle image" id="bottle3"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel1.gltf"><img
+                            src="./assets/images/modelImages/3d_button_4.webp" alt="bottle image" id="bottle4"></button>
+                </div>
+
+                <p class="top-color-header">Bottle Cap</p>
+                <div class="top-input-container">
+                    <input type="color" name="bottleTop" id="bottleTop">
+                    <div class="colorCodes">
+                        <!-- <p style="display: none;">HEX: <span id="hexCode">#000000</span></p> -->
+                        <input type="text" name="hexCode" id="hexCode" placeholder="Hexa color code" title="Hexa color code" value="#000000">
+                    </div>
+                </div>
+
+                <div class="bg-images-container">
+                    <p>Background</p>
+                </div>
+                <div class="bg-buttons-container">
+                    <button class="backgroundChangeButtons active"><img
+                            src="./assets/images/modelImages/greenBackground.webp" alt="bottle image" id="bgImage1"
+                            stone-image="./assets/images/modelImages/stone_image.webp" custom-class="normalStone" right-img-class="normal"></button>
+
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/blueBackground.webp" alt="bottle image" id="bgImage2"
+                            stone-image="./assets/images/modelImages/stone_image.webp" custom-class="normalStone" right-img-class="normal"></button>
+
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/bgBrown.webp" alt="bottle image" id="bgImage3"
+                            stone-image="./assets/images/modelImages/brown_stone_img.webp" custom-class="brownStone" right-img-class="normal"></button>
+
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/bgGreen2.webp" alt="bottle image" id="bgImage4"
+                            stone-image="./assets/images/modelImages/stoneGrass2.webp" custom-class="greenStone" right-img-class="custom"></button>
+
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/orangeBg.webp" alt="bottle image" id="bgImage5"
+                            stone-image="./assets/images/modelImages/stone_image.webp" custom-class="normalStone" right-img-class="normal"></button>
+
+                </div>
+            </div>
+
+            <!-- right side -->
+            <div class="right-side-section">
+                <model-viewer id="modelViewer" src="./assets/glb/bottleModel3.gltf" alt="3D Model" camera-controls
+                    disable-tap min-camera-orbit="auto 78deg auto" max-camera-orbit="auto 78deg auto"
+                    camera-orbit="-728.5deg 79.29deg 0.5735m" field-of-view="30deg" disable-ar
+                    exposure="1.5"></model-viewer>
+
+                    <div id="loadingSpinner" class="spinner"></div>
+
+                <div class="model-export-button-container">
+                    <button id="exportPDFButton" class="modal-button"> Export PDF <img
+                            src="./assets/images/pdf-file.png" alt=""></button>
+                    <button id="exportGLBButton" class="modal-button glb-button"> Export 3D Model <img
+                            src="./assets/images/cube.png" alt=""></button>
+                </div>
+
+                <div class="center-img-opactity">
+                    <img src="./assets/images/modelImages/3d_model_bg_opacity.webp" alt="3d opacity logo">
+                </div>
+
+                <div class="left-img-bg">
+                    <img src="./assets/images/modelImages/3d_model_bg_1.webp" alt="left image">
+                </div>
+
+                <div class="stone-img-bg">
+                    <img src="./assets/images/modelImages/stone_image.webp" alt="stone image">
+                </div>
+
+                <div class="right-img-bg">
+                    <img src="./assets/images/modelImages/3d_model_bg_2.webp" alt="left image">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 3d model popup -->
+
+
+    <div id="alert-container"></div>
+
+    <div id="customAlert" class="custom-alert" style="display: none;">
+        <div class="alert-box">
+            <span id="alertMessage"></span>
+            <button id="closeAlertButton">x</button>
+        </div>
+    </div>
+
+    <div class="pdf-modal">
+        <div class="pdf-modal-content">
+            <p>Please wait, While we export your PDF...</p>
+        </div>
+    </div>
+
+
+    <div id="toast" class="toast">
+        <p id="toastMessage">This is a toast message!</p>
+    </div>
+
+    <div class="pdf-modal-popup" style="display: none;">
+        <div class="modal-content">
+            <p>Before exporting the PDF, place the bottle in the position you want.</p>
+            <button id="confirmBtn">OK</button>
+            <button id="cancelBtn">Cancel</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Popup -->
+    <div class="popup" id="popup">
+        <h3>Enter the code to continue</h3>
+        <input type="text" id="codeInput" placeholder="Enter your code" />
+        <div class="popup-footer">
+            <button class="submit" onclick="submitCode()">Submit</button>
+            <button class="close" onclick="closePopup()">Close</button>
+        </div>
+    </div>
+
+
+    <!-- ************************* Script Section ************************* -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.2.4/fabric.min.js"
+        integrity="sha512-HkRNCiaZYxQAkHpLFYI90ObSzL0vaIXL8Xe3bM51vhdYI79RDFMLTAsmVH1xVPREmTlUWexgrQMk+c3RBTsLGw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"
+        integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.js"></script>
+
+    <script src="https://htmlsvg.netlify.app/scripts/htmlsvg.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="./assets/js/logo.js"></script>
+
+    <!-- <script src="./assets/js/script.js"></script> -->
+    <!-- <script src="./assets/js/script2.js"></script> -->
+
+
+    <script>
+
+    </script>
+</body>
+
+</html>

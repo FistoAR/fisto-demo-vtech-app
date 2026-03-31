@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>V Tech Web Application</title>
+
+    <!-- ******************************* CSS  *********************************** -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- ******************************* Font Links  ***************************** -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&family=Quicksand:wght@300..700&display=swap"
+        rel="stylesheet">
+
+    <script type="module"
+        src="https://cdn.jsdelivr.net/npm/@google/model-viewer@latest/dist/model-viewer.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="icon" href="./assets/images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+
+
+
+    <div class="main">
+
+        <!-- ************************* Navigation Bar ************************* -->
+
+        <nav class="navbar">
+            <div class="logo">
+                <!-- <img src="./assets/images/popular_logo.webp" alt="popularlogo" title="popularlogo"
+                    loading="eager" width="20%" height="auto"> -->
+                    <img src="./assets/images/rongoli.gif" alt="gif file">
+                    <img src="./assets/images/popularcompanylogo.png" alt="logo text">
+                </div>
+            <ul class="nav-links">
+                <!-- <li><a href="https://www.popularwater.in/">Home</a></li> -->
+                <!-- <li><button id="exportSVG">Export SVG</button></li> -->
+                <li><button id="exportPDF" style="display: none;">Export PDF</button></li>
+                <li><button id="exportPNG" style="display: none;">Export PNG</button></li>
+                <li><button id="uploadOwnDesign">Upload Own Design</button></li>
+                <li><button id="export3dModel">View in 3D Model</button></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                &#9776;
+            </div>
+        </nav>
+
+        <!-- ************************* Main Section ************************* -->
+        <div class="mainsection">
+            <div class="leftsection">
+                <h1>Customize Your <span>Label</span></h1>
+
+                <div class="labelsection" id="labelsection">
+
+                    <div class="template1" id="template1">
+                        <div class="header" onclick="toggleDropdown()">
+                            <h2>Template</h2>
+                            <img src="./assets/images/downarrow.png" alt="uparrow" title="uparrow" loading="eager"
+                                width="5%" height="auto" class="uparrow" id="uparrow">
+                        </div>
+                        <div class="dropdown-content1" style="display: none;">
+                            <img src="./assets/images/templates/1.webp" alt="template1" title="template1"
+                                loading="eager" width="5%" height="auto" class="template-image selected" id="template1"
+                                template-no=1 tap-color="#Ed3237">
+
+                            <img src="./assets/images/templates/2.webp" alt="template2" title="template2"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template2"
+                                template-no=2 tap-color="#D1A04B">
+
+                            <img src="./assets/images/templates/3.webp" alt="template3" title="template3"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template3"
+                                template-no=3 tap-color="#E02987">
+
+                            <img src="./assets/images/templates/4.webp" alt="template4" title="template4"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template4"
+                                template-no=4 tap-color="#A8CF45">
+
+                            <img src="./assets/images/templates/5.webp" alt="template5" title="template5"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template5"
+                                template-no=5 tap-color="#FEFEFE">
+
+                            <img src="./assets/images/templates/6.webp" alt="template6" title="template6"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template6"
+                                template-no=6 tap-color="#36C0CC">
+
+                            <img src="./assets/images/templates/7.webp" alt="template7" title="template7"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template7"
+                                template-no=7 tap-color="#FFF212">
+
+                            <img src="./assets/images/templates/8.webp" alt="template8" title="template8"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template8"
+                                template-no=8 tap-color="#00AFEF">
+
+
+
+
+
+
+
+                            <img src="./assets/images/templates/12.webp" alt="template12" title="template12"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template12"
+                                template-no=12 tap-color="#353B64">
+
+                            <img src="./assets/images/templates/13.webp" alt="template13" title="template13"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template13"
+                                template-no=13 tap-color="#373435">
+
+                            <img src="./assets/images/templates/14.webp" alt="template14" title="template14"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template14"
+                                template-no=14 tap-color="#373435">
+
+                            <img src="./assets/images/templates/15.webp" alt="template15" title="template15"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template15"
+                                template-no=15 tap-color="#6A56A2">
+
+                            <img src="./assets/images/templates/16.webp" alt="template16" title="template16"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template16"
+                                template-no=16 tap-color="#F37435">
+
+                            <img src="./assets/images/templates/17.webp" alt="template17" title="template17"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template17"
+                                template-no=17 tap-color="#353B64">
+
+                            <img src="./assets/images/templates/18.webp" alt="template18" title="template18"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template18"
+                                template-no=18 tap-color="#Ed3237">
+
+
+
+                            <img src="./assets/images/templates/20.webp" alt="template20" title="template20"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template20"
+                                template-no=20 tap-color="#0B6B44">
+
+                            <img src="./assets/images/templates/21.webp" alt="template21" title="template21"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template21"
+                                template-no=21 tap-color="#0B6B44">
+
+                            <img src="./assets/images/templates/22.webp" alt="template22" title="template22"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template22"
+                                template-no=22 tap-color="#D1A04B">
+
+                            <img src="./assets/images/templates/23.webp" alt="template23" title="template23"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template23"
+                                template-no=23 tap-color="#D1A04B">
+
+                            <img src="./assets/images/templates/24.webp" alt="template24" title="template24"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template24"
+                                template-no=24 tap-color="#36C0CC">
+
+                            <img src="./assets/images/templates/25.webp" alt="template25" title="template25"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template25"
+                                template-no=25 tap-color="#0B6B44">
+
+                            <img src="./assets/images/templates/26.webp" alt="template26" title="template26"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template26"
+                                template-no=26 tap-color="#6A56A2">
+
+                            <img src="./assets/images/templates/9.webp" alt="template9" title="template9"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template9"
+                                template-no=9 tap-color="#00AFEF">
+                            <img src="./assets/images/templates/10.webp" alt="template10" title="template10"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template10"
+                                template-no=10 tap-color="#373435">
+                            <img src="./assets/images/templates/11.webp" alt="template11" title="template11"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template11"
+                                template-no=11 tap-color="#0B6B44">
+                            <img src="./assets/images/templates/19.webp" alt="template19" title="template19"
+                                loading="eager" width="5%" height="auto" class="template-image" id="template19"
+                                template-no=19 tap-color="#A8CF45">
+
+                            <!-- <img src="./assets/images/templates/27.webp" alt="template27" title="template27" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template27" template-no=27>
+
+                            <img src="./assets/images/templates/28.webp" alt="template28" title="template28" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template28" template-no=28 style="display: none;">
+
+                            <img src="./assets/images/templates/29.webp" alt="template29" title="template29" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template29" template-no=29>
+                                
+                            <img src="./assets/images/templates/30.webp" alt="template30" title="template30" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template30" template-no=30>
+                                
+                            <img src="./assets/images/templates/31.webp" alt="template31" title="template31" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template31" template-no=31>
+
+                            <img src="./assets/images/templates/32.webp" alt="template32" title="template32" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template32" template-no=32>
+
+                            <img src="./assets/images/templates/33.webp" alt="template33" title="template33" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template33" template-no=33>
+
+                            <img src="./assets/images/templates/34.webp" alt="template34" title="template34" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template34" template-no=34 style="display: none;">
+
+                            <img src="./assets/images/templates/35.webp" alt="template35" title="template35" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template35" template-no=35>
+
+                            <img src="./assets/images/templates/36.webp" alt="template36" title="template36" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template36" template-no=36>
+
+                            <img src="./assets/images/templates/37.webp" alt="template37" title="template37" loading="eager"
+                                width="5%" height="auto" class="template-image" id="template37" template-no=37> -->
+
+                        </div>
+                    </div>
+
+
+                    <div class="upload1" id="upload1" role="region" aria-labelledby="upload-header">
+                        <div class="upload-header" id="upload-header" onclick="toggleUploadDropdown()" role="button"
+                            tabindex="0" aria-expanded="false" aria-controls="uploadsec1">
+                            <h2>Upload Your Logo</h2>
+                            <img src="./assets/images/downarrow.png" alt="Toggle Upload Section"
+                                title="Toggle Upload Section" loading="eager" width="5%" height="auto"
+                                class="uparrow" />
+                        </div>
+                        <div class="uploadsec1" id="uploadsec1" role="region" aria-label="Upload section" tabindex="-1">
+                            <input type="file" id="fileInput" style="display:none" accept=".jpg, .jpeg, .png, .pdf"
+                                aria-label="Choose logo file" tabindex="0" />
+                            <div role="button" aria-label="Click to upload logo" tabindex="0" id="uploadArea">
+                                <img src="./assets/images/uploadarrow.png" alt="Upload logo" title="Upload logo"
+                                    loading="eager" width="5%" height="auto" id="uploadArrow" />
+                                <h3 id="uploadText">Choose a file or drag & drop it here</h3>
+                                <h4>JPEG, PNG, PDF formats, up to 10MB</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="companyname1" id="companyname1">
+                        <div class="companyname-header" onclick="toggleCompanyDropdown()">
+                            <h2>Your Company Name</h2>
+                            <img src="./assets/images/downarrow.png" alt="uparrow" title="uparrow" loading="eager"
+                                width="5%" height="auto" class="uparrow">
+                        </div>
+                        <div class="namesec1">
+                            <textarea name="text" id="textArea" placeholder="Your Company Name"></textarea>
+
+                            <div class="dropdown">
+                                <div id="dropdownButton" class="dropdown-button">
+                                    Select Font <span class="dropdown-arrow"><i
+                                            class="fa-solid fa-chevron-down"></i></span>
+                                </div>
+                                <div id="dropdownMenu" class="dropdown-menu">
+                                    <div class="dropdown-option" data-font="Nature Beauty"
+                                        data-font-path="./assets/fonts/NatureBeauty.ttf" data-font-no="1">Nature Beauty
+                                    </div>
+                                    <div class="dropdown-option" data-font="Datacron"
+                                        data-font-path="./assets/fonts/Datacron.ttf" data-font-no="2">Datacron</div>
+                                    <div class="dropdown-option" data-font="Fonarto"
+                                        data-font-path="./assets/fonts/Fonarto.ttf" data-font-no="3">Fonarto</div>
+                                    <div class="dropdown-option" data-font="Balloon"
+                                        data-font-path="./assets/fonts/balloon.ttf" data-font-no="4">Balloon</div>
+                                    <div class="dropdown-option" data-font="Edo" data-font-path="./assets/fonts/edo.ttf"
+                                        data-font-no="5">Edo</div>
+                                    <div class="dropdown-option" data-font="Jumping Chick"
+                                        data-font-path="./assets/fonts/JumpingChick.ttf" data-font-no="6">Jumping Chick
+                                    </div>
+                                    <div class="dropdown-option" data-font="Boogie Boys"
+                                        data-font-path="./assets/fonts/BoogieBoys.otf" data-font-no="7">Boogie Boys
+                                    </div>
+                                    <div class="dropdown-option" data-font="Sunny Spells"
+                                        data-font-path="./assets/fonts/SunnySpells.ttf" data-font-no="8">Sunny Spells
+                                    </div>
+                                    <div class="dropdown-option" data-font="Merienda"
+                                        data-font-path="./assets/fonts/Merienda.ttf" data-font-no="9">Merienda</div>
+                                    <div class="dropdown-option" data-font="Good Times"
+                                        data-font-path="./assets/fonts/GoodTimes.ttf" data-font-no="10">Good Times</div>
+                                    <div class="dropdown-option" data-font="Scarytale"
+                                        data-font-path="./assets/fonts/Scarytalee.ttf" data-font-no="11">Scarytale</div>
+                                    <div class="dropdown-option" data-font="Alro"
+                                        data-font-path="./assets/fonts/alro.ttf" data-font-no="12">Alro</div>
+                                    <div class="dropdown-option" data-font="Blade rounded"
+                                        data-font-path="./assets/fonts/bladeRounded.ttf" data-font-no="13">Blade rounded
+                                    </div>
+                                    <div class="dropdown-option" data-font="Airstrike Academy"
+                                        data-font-path="./assets/fonts/airstrike.ttf" data-font-no="14">Airstrike
+                                        Academy</div>
+
+                                    <div class="dropdown-option" data-font="Race Sport"
+                                        data-font-path="./assets/fonts/RaceSport.ttf" data-font-no="15">Race Sport</div>
+
+                                    <div class="dropdown-option" data-font="HalvettBlackCond"
+                                        data-font-path="./assets/fonts/HALVKC.TTF" data-font-no="16">HalvettBlackCond
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="AGRevueCyr-Roman"
+                                        data-font-path="./assets/fonts/revenue.ttf" data-font-no="17">AGRevueCyr-Roman
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="Aestera"
+                                        data-font-path="./assets/fonts/Aestera.ttf" data-font-no="18">Aestera</div>
+
+                                    <div class="dropdown-option" data-font="Agraham"
+                                        data-font-path="./assets/fonts/Agraham.otf" data-font-no="19">Agraham</div>
+
+                                    <div class="dropdown-option" data-font="AL_Nevrada"
+                                        data-font-path="./assets/fonts/AL_Nevrada_PersonalUseOnly.otf"
+                                        data-font-no="20">AL_Nevrada</div>
+
+                                    <div class="dropdown-option" data-font="BalapDemo"
+                                        data-font-path="./assets/fonts/BalapDemoRegular.ttf" data-font-no="21">BalapDemo
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="Bangkok"
+                                        data-font-path="./assets/fonts/bangkokb.TTF" data-font-no="22">Bangkok</div>
+
+                                    <div class="dropdown-option" data-font="Basmala"
+                                        data-font-path="./assets/fonts/Basmala.ttf" data-font-no="23">Basmala</div>
+
+                                    <div class="dropdown-option" data-font="Battlesbridge Demo"
+                                        data-font-path="./assets/fonts/BattlesbridgeDemoRegular.ttf" data-font-no="24">
+                                        Battlesbridge Demo</div>
+
+                                    <div class="dropdown-option" data-font="Berdano"
+                                        data-font-path="./assets/fonts/Berdano-Regular.otf" data-font-no="25">Berdano
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="Catchland"
+                                        data-font-path="./assets/fonts/Catchland_PERSONAL_USE_ONLY.otf"
+                                        data-font-no="26">Catchland</div>
+
+                                    <div class="dropdown-option" data-font="Firlest"
+                                        data-font-path="./assets/fonts/Firlest-Regular.otf" data-font-no="27">Firlest
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="Rekalgera"
+                                        data-font-path="./assets/fonts/Rekalgera-Regular.otf" data-font-no="28">
+                                        Rekalgera</div>
+
+                                    <div class="dropdown-option" data-font="Slugs Racer"
+                                        data-font-path="./assets/fonts/slugs-racer.otf" data-font-no="29">Slugs Racer
+                                    </div>
+
+                                    <div class="dropdown-option" data-font="The Richland"
+                                        data-font-path="./assets/fonts/the-richland.otf" data-font-no="30">The Richland
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="fontImageContainer" class="image-container"></div>
+
+                            <select name="Font-family" id="Font-family1" style="display: none;">
+                                <option selected>Font family</option>
+                                <option value="Nature Beauty">Nature Beauty</option>
+                                <option value="Datacron">Datacron</option>
+                                <option value="Fonarto">Fonarto</option>
+                                <option value="Balloon">Balloon</option>
+                                <option value="Edo">Edo</option>
+                                <option value="Jumping Chick">Jumping Chick</option>
+                                <option value="Boogie Boys">Boogie Boys</option>
+                                <option value="Sunny Spells">Sunny Spells</option>
+                                <option value="Merienda">Merienda</option>
+                                <option value="Good Times">Good Times</option>
+                                <option value="Scarytale">Scarytale</option>
+                                <option value="Alro">Alro</option>
+                                <option value="Blade rounded">Blade rounded</option>
+                                <option value="Airstrike Academy">Airstrike Academy</option>
+                                <option value="Race Sport">Race Sport</option>
+                            </select>
+
+                            <div style="display: none; align-items: center; margin-top: 10px;">
+                                <input id="font-style1" disabled value="Font Size" class="font-size-text">
+                                <!-- <option value="normal" selected>Font Size</option>
+                                    <option value="bold">Bold</option>
+                                    <option value="italic">Italic</option>
+                                    <option value="underline">Underline</option>
+                                    <option value="bold italic">Bold Italic</option>
+                                </select> -->
+                                <!-- <p >Font Size: </p> -->
+                            </div>
+                            <div class="fontSizeDiv">
+                                <p>Font size: </p>
+                                <input type="number" id="numberInput1" value="16"
+                                    style="margin-left: 10px; ">
+                            </div>
+
+                            <div class="alignment-container" style="display: flex; align-items: center;">
+                                <!-- Alignment Icons -->
+                                <div class="alignment1" style="display: flex; align-items: center;">
+                                    <img src="./assets/images/left.png" alt="lefticon" title="lefticon" loading="eager"
+                                        width="5%" height="auto" class="alignment-icon" id="left-align">
+                                    <img src="./assets/images/center.png" alt="centericon" title="centericon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon"
+                                        id="center-align">
+                                    <img src="./assets/images/right.png" alt="righticon" title="righticon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon"
+                                        id="right-align">
+                                    <img src="./assets/images/tidyup.png" alt="tidyupicon" title="tidyupicon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon hidden-img"
+                                        id="tidyup-align">
+                                </div>
+
+
+                                <!-- Color Picker -->
+                                <input type="color" id="color-picker1" name="color" value="#83D086"
+                                    style="margin-left: 10px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="address1" id="address1">
+                        <div class="address-header" onclick="toggleAddressDropdown()">
+                            <h2>Your Address</h2>
+                            <img src="./assets/images/downarrow.png" alt="uparrow" title="uparrow" loading="eager"
+                                width="5%" height="auto" class="uparrow">
+                        </div>
+                        <div class="addresssec1">
+                            <textarea name="text" id="textArea1" placeholder="Type Here"></textarea>
+                            <select name="Font-family" id="addressFont-family1">
+                                <option selected>Font family</option>
+                                <option value="Arial">Arial</option>
+                                <option value="Georgia">Georgia</option>
+                                <option value="Times New Roman">Times New Roman</option>
+                                <option value="Courier New">Courier New</option>
+                                <option value="Verdana">Verdana</option>
+                                <option value="Tahoma">Tahoma</option>
+                                <option value="Trebuchet MS">Trebuchet MS</option>
+                                <option value="Comic Sans MS">Comic Sans MS</option>
+                                <option value="Lucida Console">Lucida Console</option>
+                                <option value="Roboto">Roboto</option>
+                            </select>
+                            <div style="display: flex; align-items: center;">
+                                <select id="addressfont-style1">
+                                    <option value="normal" selected>Normal</option>
+                                    <option value="bold">Bold</option>
+                                    <option value="italic">Italic</option>
+                                    <option value="underline">Underline</option>
+                                    <option value="bold italic">Bold Italic</option>
+                                </select>
+                                
+                            </div>
+
+                            <div class="fontSizeDiv">
+                                <p>Font size: </p>
+                                <input type="number" id="addressnumberInput1" value="16"
+                                    style="margin-left: 10px;">
+                            </div>
+
+                            <div class="addressalignment-container" style="display: flex; align-items: center;">
+                                <!-- Alignment Icons -->
+                                <div class="addressalignment1" style="display: flex; align-items: center;">
+                                    <img src="./assets/images/left.png" alt="lefticon" title="lefticon" loading="eager"
+                                        width="5%" height="auto" class="alignment-icon" id="left-align">
+                                    <img src="./assets/images/center.png" alt="centericon" title="centericon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon"
+                                        id="center-align">
+                                    <img src="./assets/images/right.png" alt="righticon" title="righticon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon"
+                                        id="right-align">
+                                    <img src="./assets/images/tidyup.png" alt="tidyupicon" title="tidyupicon"
+                                        loading="eager" width="5%" height="auto" class="alignment-icon hidden-img"
+                                        id="tidyup-align">
+                                </div>
+
+                                <!-- Color Picker -->
+                                <input type="color" id="address-color-picker1" name="color" value="#83D086"
+                                    style="margin-left: 10px;">
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="yesno">
+                        <span>Do you want to upload a promotion image?</span>
+                        <div class="radio-buttons">
+                            <label class="containerLabel"><input type="radio" name="upload" value="yes"><span>
+                                    Yes</span></label>
+                            <label class="containerLabel"><input type="radio" name="upload" value="no"><span>
+                                    No</span></label>
+                        </div>
+                    </div>
+
+                    <div class="upload2" id="upload2" role="region" aria-labelledby="uploadHeader2">
+                        <div class="upload-header2" id="uploadHeader2" tabindex="0" role="button" aria-expanded="false"
+                            aria-controls="uploadsec2" aria-label="Upload your logo section">
+                            <h2>Upload Your Image</h2>
+                            <img src="./assets/images/downarrow.png" alt="Toggle dropdown" title="Toggle dropdown"
+                                loading="eager" width="5%" height="auto" class="uparrow2" />
+                        </div>
+                        <div class="uploadsec2" id="uploadsec2" style="display: none;" role="region" aria-live="polite"
+                            aria-hidden="true">
+                            <input type="file" id="fileInput2" style="display: none" aria-label="Select file to upload">
+                            <img src="./assets/images/uploadarrow.png" alt="Open file manager" title="Open file manager"
+                                loading="eager" width="5%" height="auto" id="uploadArrow2" role="button"
+                                aria-label="Click or press Enter/Space to open file manager" />
+                            <h3 id="uploadText2">Choose a file or drag & drop it here</h3>
+                            <h4>JPEG, PNG, PDF formats, up to 10MB</h4>
+                        </div>
+                    </div>
+
+                    <div class="yesno" style="margin-top: 5%;">
+                        <span>Do you want to upload a QR image?</span>
+                        <div class="radio-buttons">
+                            <label class="containerLabel"><input type="radio" name="uploadQR" value="yes"><span>
+                                    Yes</span></label>
+                            <label class="containerLabel"><input type="radio" name="uploadQR" value="no"><span>
+                                    No</span></label>
+                        </div>
+                    </div>
+
+                    <div class="upload3" id="upload3" role="region" aria-labelledby="uploadHeader3"
+                        style="display: none;">
+                        <div class="upload-header3" id="uploadHeader3" tabindex="0" role="button" aria-expanded="false"
+                            aria-controls="uploadsec3" aria-label="Upload your qr section">
+                            <h2>Upload Your QR Image</h2>
+                            <img src="./assets/images/downarrow.png" alt="Toggle dropdown" title="Toggle dropdown"
+                                loading="eager" width="5%" height="auto" class="uparrow3" />
+                        </div>
+                        <div class="uploadsec3" id="uploadsec3" style="display: none;" role="region" aria-live="polite"
+                            aria-hidden="true">
+                            <input type="file" id="fileInput3" style="display: none" aria-label="Select file to upload">
+                            <img src="./assets/images/uploadarrow.png" alt="Open file manager" title="Open file manager"
+                                loading="eager" width="5%" height="auto" id="uploadArrow3" role="button"
+                                aria-label="Click or press Enter/Space to open file manager" />
+                            <h3 id="uploadText3">Choose a file or drag & drop it here</h3>
+                            <h4>JPEG, PNG, PDF formats, up to 10MB</h4>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="rightsection" style="position: relative;">
+                <!-- Template Image -->
+                <a style="display: none;">
+                    <img id="right-section-image" src="./assets/images/templates/1.webp" alt="template1"
+                        title="template1" loading="eager" width="5%" height="auto">
+                </a>
+
+                <!-- Logo Image Section -->
+                <img class="logo-upload" id="logoImage" src="assets/images/yourLogoWhite.png" alt="Logo"
+                    style="display: none;">
+
+                <!-- Text Section -->
+                <div id="text-section" class="text-section"
+                    style="position: absolute; top: 40%; left: 50%; transform: translateX(-50%); text-align: center; z-index: 999; color: white; display: none;">
+                    <span id="companySection">Your text here</span>
+                </div>
+
+                <!-- Custom Image Section -->
+
+                <!-- <img id="custom-image" class="custom-image" src="assets/images/promotionhere.png" alt="Custom Image"> -->
+
+                <div id="absolutePositioner" style="display: none;">
+                    <div id="custom-image-container" class="custom-image-container" style="position: relative;">
+                        <img id="custom-image" class="custom-image" src="assets/images/promotionhere.png"
+                            alt="Custom Image">
+                        <!-- Resize Handles will be positioned around this container -->
+                    </div>
+                </div>
+
+                <!-- Address Section -->
+                <div id="address-section" class="address-section"
+                    style="position: absolute; bottom: 5%; left: 50%; transform: translateX(-50%); text-align: center; display: none;">
+                    <span id="addressSection">Your address here</span>
+                </div>
+
+                <canvas id="canvas" class="canvas">
+                </canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 3d model popup -->
+
+    <div id="modelViewerModal" class="modal">
+        <div class="modal-content">
+            <img src="./assets/images/360-degrees.gif" alt="" class="model-360-img">
+            <span class="close">&times;</span>
+            <div class="flex-container">
+                <div class="button-container">
+                    <p class="button-header">Models</p>
+                    <button class="bottleChangeButton active" model-src="./assets/glb/bottleModel3.gltf"><img
+                            src="./assets/images/modelImages/3d_button_1.webp" alt="bottle image" id="bottle1" data-color="#bc966b"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel2.gltf"><img
+                            src="./assets/images/modelImages/3d_button_2.webp" alt="bottle image" id="bottle2" data-color="#81322d"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel4.gltf"><img
+                            src="./assets/images/modelImages/3d_button_3.webp" alt="bottle image" id="bottle3" data-color="#ec4f96"></button>
+                    <button class="bottleChangeButton" model-src="./assets/glb/bottleModel1.gltf"><img
+                            src="./assets/images/modelImages/3d_button_4.webp" alt="bottle image" id="bottle4" data-color="#804498"></button>
+                    <div class="input-container" style="display: none;">
+                        <label for="topColorChanger">Tap Color:</label>
+                        <input type="color" name="colorChanger" id="topColorChanger">
+                    </div>
+
+                    <p class="button-header">Background</p>
+                    <div class="bg-images-container">
+                        <button class="backgroundChangeButtons active"><img
+                            src="./assets/images/modelImages/greenBackground.webp" alt="bottle image" id="bgImage1" custom-class="normalStone" 
+                            stone-image="./assets/images/modelImages/stone_image.webp"></button>
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/blueBackground.webp" alt="bottle image" id="bgImage2" custom-class="normalStone" 
+                            stone-image="./assets/images/modelImages/stone_image.webp"></button>
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/bgBrown.webp" alt="bottle image" id="bgImage3" custom-class="brownStone" 
+                            stone-image="./assets/images/modelImages/brown_stone_img.webp"></button>
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/bgGreen2.webp" alt="bottle image" id="bgImage4" custom-class="greenStone" 
+                            stone-image="./assets/images/modelImages/stoneGrass.webp"></button>
+                    <button class="backgroundChangeButtons"><img
+                            src="./assets/images/modelImages/orangeBg.webp" alt="bottle image" id="bgImage5" custom-class="normalStone" 
+                            stone-image="./assets/images/modelImages/stone_image.webp"></button>
+                    </div>
+                </div>
+
+              
+
+                <model-viewer id="modelViewer" src="./assets/glb/bottleModel3.gltf" alt="3D Model" camera-controls
+                    disable-tap min-camera-orbit="auto 78deg auto" max-camera-orbit="auto 78deg auto"
+                    camera-orbit="-728.5deg 79.29deg 0.5735m" field-of-view="30deg" disable-ar
+                    exposure="1.5"></model-viewer>
+
+                <div id="loadingSpinner" class="spinner"></div>
+            </div>
+            <div class="center-img-opactity">
+                <img src="./assets/images/modelImages/3d_model_bg_opacity.webp" alt="3d opacity logo">
+            </div>
+            <div class="left-img-bg">
+                <img src="./assets/images/modelImages/3d_model_bg_1.webp" alt="left image">
+            </div>
+            <div class="stone-img-bg">
+                <img src="./assets/images/modelImages/stone_image.webp" alt="stone image">
+            </div>
+            <div class="right-img-bg">
+                <img src="./assets/images/modelImages/3d_model_bg_2.webp" alt="left image">
+            </div>
+            <div class="model-export-button-container">
+                <button id="exportPDFButton" class="modal-button"> Export PDF <img src="./assets/images/pdf-file.png"
+                        alt=""></button>
+                <button id="exportGLBButton" class="modal-button glb-button"> Export 3D Model <img
+                        src="./assets/images/cube.png" alt=""></button>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="alert-container"></div>
+
+    <div id="customAlert" class="custom-alert" style="display: none;">
+        <div class="alert-box">
+            <span id="alertMessage"></span>
+            <button id="closeAlertButton">x</button>
+        </div>
+    </div>
+
+    <div class="pdf-modal">
+        <div class="pdf-modal-content">
+            <p>Please wait, While we export your PDF...</p>
+        </div>
+    </div>
+
+
+    <div class="signup-form">
+        <div class="signup-contents">
+            <i class="fa-solid fa-xmark close-button-signup"></i>
+
+            <form id="signupForm">
+                <h2>Enter Details</h2>
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile</label>
+                    <input type="tel" id="mobile" name="mobile" pattern="^[0-9]{10}$" required maxlength="10" />
+                    <small>Enter 10-digit mobile number</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email ID</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="toast" class="toast">
+        <p id="toastMessage">This is a toast message!</p>
+    </div>
+
+    <div class="pdf-modal-popup" style="display: none;">
+        <div class="modal-content">
+            <p>Before exporting the PDF, place the bottle in the position you want.</p>
+            <button id="confirmBtn">OK</button>
+            <button id="cancelBtn">Cancel</button>
+        </div>
+    </div>
+    <!-- ************************* Script Section ************************* -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.2.4/fabric.min.js"
+        integrity="sha512-HkRNCiaZYxQAkHpLFYI90ObSzL0vaIXL8Xe3bM51vhdYI79RDFMLTAsmVH1xVPREmTlUWexgrQMk+c3RBTsLGw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"
+        integrity="sha512-BNaRQnYJYiPSqHHDb58B0yaPfCu+Wgds8Gp/gU33kqBtgNS4tSPHuGibyoeqMV/TJlSKda6FXzoEyYGjTe+vXA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.9.2/html2pdf.bundle.js"></script>
+
+    <script src="https://htmlsvg.netlify.app/scripts/htmlsvg.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/script2.js"></script>
+
+
+    <script>
+
+    </script>
+</body>
+
+</html>
